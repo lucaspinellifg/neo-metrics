@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#7B8089"/>
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#fff" stroke-opacity="0.2" stroke-width="60"/>
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round" stroke-dasharray="1885" stroke-dashoffset="520" transform="rotate(-90 512 512)"/>
+  <!-- N da Neo Co., 240 de largura, centrado no anel (com leve ajuste óptico pra cima) -->
+  <path fill="#fff" fill-rule="evenodd" transform="translate(392 382) scale(0.168421) translate(-230 -225)" d="M230,280 Q230,225 285,225 H515 Q555,225 580,255 L1255,1010 V280 Q1255,225 1310,225 H1600 Q1655,225 1655,290 V1665 Q1655,1720 1600,1720 H285 Q230,1720 230,1665 Z M615,795 V1360 H1080 Z"/>
+</svg>
